@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-leaf-50 text-leaf-900 antialiased dark:bg-bark-900 dark:text-[#e6efe8];
+  }
+}
