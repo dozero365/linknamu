@@ -2,8 +2,8 @@ import type { Profile } from '@/lib/types';
 
 // 내 페이지 내용은 이 파일만 수정하면 됩니다.
 export const profileData: Profile = {
-  name: '홍길동',
-  bio: '웹 개발자 · 글 쓰는 프리랜서 🌱',
+  name: '하다영',
+  bio: '초등교사/ 요즘에는 AI에 관심이 많아요.',
   avatar: '/avatar.svg',
   links: [
     { id: 'instagram', title: 'Instagram', url: 'https://instagram.com/', icon: '📸' },
